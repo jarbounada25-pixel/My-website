@@ -93,6 +93,7 @@ h4{
 
 #intro{
     flex:1;
+background-color: #d9b8f0;
 }
 
 #first img{
@@ -125,9 +126,14 @@ h4{
 }
 #email{
     color: #804c79;
-  background-color:#b282e9 ;
+    background-color:#b282e9 ;
     padding: 20px;
     margin-bottom:0;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    gap: 40px;
+    flex-wrap: wrap;
 }
 .submit{
     color: #aba6af;
@@ -137,10 +143,23 @@ h4{
     
     background-color: #4b176f;
 }
+.cont{
+    border-radius: 270px ;
+    background-color: #9553e0;
+    border: #863ed8 30px solid;
+    padding: 15px;
+    margin: 20px;
+    color: #d9b8f0;
+    align-items: center;
+    font-size: 20px;
+    justify-content: center;
+    display: flex;
+}
 .submit{
     background-color:#4b176f ;
     color: white;
-    padding: 12px 28px;
+    padding: 15px;
+    margin: 20px;
     border-radius: 25px;
     border: none;
 }
@@ -201,5 +220,15 @@ h4{
     background-color:#d9b8f0;
     padding: 20px;
     margin: 30px;
-    
+    display: inline-block;
+}
+#welcome{
+ background-color: #915dbd;
+ color: #e8c7ff;
+ padding: 20px;
+ border-radius: 20px ;
+ text-align: center;
+ margin: 20px;
+ cursor: pointer;
+ display: inline-block;
 }
